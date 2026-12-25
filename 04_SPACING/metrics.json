@@ -1,0 +1,571 @@
+{
+  "unitsPerEm": 1000,
+  "shirorekhaY": 180,
+  "baselineY": 820,
+  "glyphs": {
+    "U+0905": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0906": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0907": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0908": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0909": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090A": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090B": {
+      "category": "vowels",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090C": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090D": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090E": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+090F": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0910": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0911": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0912": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0913": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0914": {
+      "category": "vowels",
+      "advanceWidth": 860,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0960": {
+      "category": "vowels",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0961": {
+      "category": "vowels",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0915": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0916": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0917": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0918": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0919": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091A": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091B": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091C": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091D": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091E": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091F": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0920": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0921": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0922": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0923": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0924": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0925": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0926": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0927": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0928": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0929": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092A": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092B": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092C": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092D": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092E": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+092F": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0930": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0931": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0932": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0933": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0934": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0935": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0936": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0937": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0938": {
+      "category": "consonants",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0939": {
+      "category": "consonants",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0901": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0902": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0903": {
+      "category": "matras",
+      "advanceWidth": 340,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+093C": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+093E": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+093F": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0940": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0941": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0942": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0943": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0944": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0945": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0946": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0947": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0948": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0949": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+094A": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+094B": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+094C": {
+      "category": "matras",
+      "advanceWidth": 300,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+094D": {
+      "category": "matras",
+      "advanceWidth": 280,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0950": {
+      "category": "punctuation",
+      "advanceWidth": 780,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0964": {
+      "category": "punctuation",
+      "advanceWidth": 420,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0965": {
+      "category": "punctuation",
+      "advanceWidth": 540,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0966": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0967": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0968": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0969": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096A": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096B": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096C": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096D": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096E": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+096F": {
+      "category": "punctuation",
+      "advanceWidth": 600,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0915_U+094D_U+0937": {
+      "category": "conjuncts",
+      "advanceWidth": 800,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0924_U+094D_U+0930": {
+      "category": "conjuncts",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+091C_U+094D_U+091E": {
+      "category": "conjuncts",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0936_U+094D_U+0930": {
+      "category": "conjuncts",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0926_U+094D_U+092F": {
+      "category": "conjuncts",
+      "advanceWidth": 740,
+      "lsb": 80,
+      "rsb": 80
+    },
+    "U+0926_U+094D_U+0935": {
+      "category": "conjuncts",
+      "advanceWidth": 680,
+      "lsb": 80,
+      "rsb": 80
+    }
+  }
+}
