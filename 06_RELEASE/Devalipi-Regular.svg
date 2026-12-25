@@ -1,0 +1,97 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <font id="Devalipi-Regular" horiz-adv-x="680">
+      <font-face font-family="Devalipi Regular" units-per-em="1000" ascent="820" descent="-180"/>
+      <missing-glyph horiz-adv-x="680"/>
+      <glyph glyph-name="uni0905" unicode="&#x0905;" horiz-adv-x="680" d="M116 180H636 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470"/>
+      <glyph glyph-name="uni0906" unicode="&#x0906;" horiz-adv-x="860" d="M116 180H816 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470 M780 180V820"/>
+      <glyph glyph-name="uni0907" unicode="&#x0907;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M600 470H400 A130 130 0 1 1 270 340 Q270 180 440 180"/>
+      <glyph glyph-name="uni0908" unicode="&#x0908;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M600 470H430 A110 110 0 1 1 320 360 Q320 180 470 180 M180 310 A65 65 0 1 0 180 440 A65 65 0 1 0 180 310"/>
+      <glyph glyph-name="uni0909" unicode="&#x0909;" horiz-adv-x="680" d="M116 180H636 M200 180V620 A164 164 0 0 0 528 620 V180 M236 500H492"/>
+      <glyph glyph-name="uni090A" unicode="&#x090A;" horiz-adv-x="860" d="M116 180H816 M200 180V620 A164 164 0 0 0 528 620 V180 M236 500H492 M780 180V820"/>
+      <glyph glyph-name="uni090B" unicode="&#x090B;" horiz-adv-x="740" d="M116 180H720 M420 180V820 M180 340 L420 500 L180 660 M420 460 H560 A120 120 0 0 1 680 580 A90 90 0 0 1 560 670"/>
+      <glyph glyph-name="uni090C" unicode="&#x090C;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M240 460 H420 A120 120 0 1 0 240 620 V460"/>
+      <glyph glyph-name="uni090D" unicode="&#x090D;" horiz-adv-x="680" d="M116 180H636 M220 180 V440 L420 680 M520 180 V380 A100 100 0 0 1 420 480 M220 100 A120 70 0 0 0 460 100"/>
+      <glyph glyph-name="uni090E" unicode="&#x090E;" horiz-adv-x="680" d="M116 180H636 M220 180 V440 L420 680 M520 180 V380 A100 100 0 0 1 420 480 M380 180 Q320 90 260 110"/>
+      <glyph glyph-name="uni090F" unicode="&#x090F;" horiz-adv-x="680" d="M116 180H636 M220 180 V440 L420 680 M520 180 V380 A100 100 0 0 1 420 480"/>
+      <glyph glyph-name="uni0910" unicode="&#x0910;" horiz-adv-x="680" d="M116 180H636 M220 180 V440 L420 680 M520 180 V380 A100 100 0 0 1 420 480 M420 180 Q320 60 220 60"/>
+      <glyph glyph-name="uni0911" unicode="&#x0911;" horiz-adv-x="860" d="M116 180H816 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470 M780 180V820 M640 100 A120 70 0 0 0 840 100"/>
+      <glyph glyph-name="uni0912" unicode="&#x0912;" horiz-adv-x="860" d="M116 180H816 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470 M780 180V820 M780 180 Q720 90 660 110"/>
+      <glyph glyph-name="uni0913" unicode="&#x0913;" horiz-adv-x="860" d="M116 180H816 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470 M780 180V820 M780 180 Q680 60 560 60"/>
+      <glyph glyph-name="uni0914" unicode="&#x0914;" horiz-adv-x="860" d="M116 180H816 M460 180V310 A190 190 0 1 0 460 690 A130 130 0 0 1 330 820 M600 180V820 M460 310L578 470 M780 180V820 M780 180 Q700 60 580 60 M720 180 Q620 40 480 60"/>
+      <glyph glyph-name="uni0960" unicode="&#x0960;" horiz-adv-x="740" d="M116 180H720 M420 180V820 M180 340 L420 500 L180 660 M420 460 H560 A120 120 0 0 1 680 580 A90 90 0 0 1 560 670 A90 90 0 0 1 680 760"/>
+      <glyph glyph-name="uni0961" unicode="&#x0961;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M240 460 H420 A120 120 0 1 0 240 620 V460 M240 660 A100 100 0 0 0 420 760"/>
+      <glyph glyph-name="uni0915" unicode="&#x0915;" horiz-adv-x="680" d="M116 180H636 M380 180V820 M380 420 A160 160 0 1 0 380 680 M380 470 H540 A90 90 0 0 1 630 560 V680"/>
+      <glyph glyph-name="uni0916" unicode="&#x0916;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M220 180 V340 A140 140 0 0 0 360 480 H460 V620 A140 140 0 0 1 320 760 H200"/>
+      <glyph glyph-name="uni0917" unicode="&#x0917;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M240 180 V540 A140 140 0 0 0 520 540"/>
+      <glyph glyph-name="uni0918" unicode="&#x0918;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 180 V360 A120 120 0 0 0 440 360 V500 A120 120 0 0 1 200 500 V720 H560"/>
+      <glyph glyph-name="uni0919" unicode="&#x0919;" horiz-adv-x="680" d="M116 180H636 M360 180 V310 A125 125 0 1 0 360 560 A135 135 0 1 1 260 790 M485 560 L610 680"/>
+      <glyph glyph-name="uni091A" unicode="&#x091A;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M220 340 H470 A110 110 0 0 1 360 450 H290 A110 110 0 0 0 400 560 H600"/>
+      <glyph glyph-name="uni091B" unicode="&#x091B;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 320 A100 100 0 1 0 200 520 A115 115 0 0 0 360 640 H600"/>
+      <glyph glyph-name="uni091C" unicode="&#x091C;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 440 H480 M200 340 V540 A140 140 0 0 0 480 540"/>
+      <glyph glyph-name="uni091D" unicode="&#x091D;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 280 A100 100 0 1 1 200 480 H460 M200 480 A120 120 0 1 0 440 600"/>
+      <glyph glyph-name="uni091E" unicode="&#x091E;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M220 260 V540 A140 140 0 0 0 500 540 M500 450 H600"/>
+      <glyph glyph-name="uni091F" unicode="&#x091F;" horiz-adv-x="680" d="M116 180H636 M340 180 V360 H460 A140 140 0 1 1 320 500"/>
+      <glyph glyph-name="uni0920" unicode="&#x0920;" horiz-adv-x="680" d="M116 180H636 M380 180 V320 A160 160 0 1 0 380 640 A160 160 0 1 0 380 320"/>
+      <glyph glyph-name="uni0921" unicode="&#x0921;" horiz-adv-x="680" d="M116 180H636 M380 180 V310 A125 125 0 1 0 380 560 A135 135 0 1 1 280 790"/>
+      <glyph glyph-name="uni0922" unicode="&#x0922;" horiz-adv-x="680" d="M116 180H636 M380 180 V300 A120 120 0 1 0 380 540 A120 120 0 1 1 380 780 M380 540 A70 70 0 1 0 450 610"/>
+      <glyph glyph-name="uni0923" unicode="&#x0923;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 180 V500 A140 140 0 0 0 480 500 V180"/>
+      <glyph glyph-name="uni0924" unicode="&#x0924;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M240 440 H460 A140 140 0 0 0 320 580 V780"/>
+      <glyph glyph-name="uni0925" unicode="&#x0925;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M240 240 A110 110 0 1 0 240 460 H420 V780"/>
+      <glyph glyph-name="uni0926" unicode="&#x0926;" horiz-adv-x="680" d="M116 180H636 M380 180 V310 A125 125 0 1 0 380 560 H540 V820"/>
+      <glyph glyph-name="uni0927" unicode="&#x0927;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 220 A100 100 0 1 0 200 420 H440 V780"/>
+      <glyph glyph-name="uni0928" unicode="&#x0928;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 480 H600 M200 480 V760"/>
+      <glyph glyph-name="uni0929" unicode="&#x0929;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 480 H600 M200 480 V760 M320 780 A28 28 0 1 0 320 836 A28 28 0 1 0 320 780"/>
+      <glyph glyph-name="uni092A" unicode="&#x092A;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 180 V520 A140 140 0 0 0 480 520 V180"/>
+      <glyph glyph-name="uni092B" unicode="&#x092B;" horiz-adv-x="680" d="M116 180H636 M360 180V820 M360 440 A140 140 0 1 0 360 660 M360 490 H540 A90 90 0 0 1 630 580 V740"/>
+      <glyph glyph-name="uni092C" unicode="&#x092C;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M360 480 A160 160 0 1 0 360 520 M248 368 L472 632"/>
+      <glyph glyph-name="uni092D" unicode="&#x092D;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M240 240 A100 100 0 1 0 240 440 H440 M240 440 H660"/>
+      <glyph glyph-name="uni092E" unicode="&#x092E;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 180 V460 A130 130 0 0 0 460 460 H660"/>
+      <glyph glyph-name="uni092F" unicode="&#x092F;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M200 320 A120 120 0 0 1 440 320 V520 A140 140 0 0 0 600 520"/>
+      <glyph glyph-name="uni0930" unicode="&#x0930;" horiz-adv-x="680" d="M116 180H636 M360 180 V300 A125 125 0 1 0 360 550 L540 780"/>
+      <glyph glyph-name="uni0931" unicode="&#x0931;" horiz-adv-x="680" d="M116 180H636 M360 180 V300 A125 125 0 1 0 360 550 L540 780 M280 780 A28 28 0 1 0 280 836 A28 28 0 1 0 280 780"/>
+      <glyph glyph-name="uni0932" unicode="&#x0932;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 480 H460 V780 M200 480 A120 120 0 0 1 440 480"/>
+      <glyph glyph-name="uni0933" unicode="&#x0933;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 480 H460 V780 M200 480 A120 120 0 0 1 440 480 M520 740 L640 840"/>
+      <glyph glyph-name="uni0934" unicode="&#x0934;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 480 H460 V780 M200 480 A120 120 0 0 1 440 480 M520 740 L640 840 M340 780 A28 28 0 1 0 340 836 A28 28 0 1 0 340 780"/>
+      <glyph glyph-name="uni0935" unicode="&#x0935;" horiz-adv-x="680" d="M116 180H636 M600 180V820 M380 480 A160 160 0 1 0 380 520"/>
+      <glyph glyph-name="uni0936" unicode="&#x0936;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M220 260 A110 110 0 1 1 220 480 L480 680"/>
+      <glyph glyph-name="uni0937" unicode="&#x0937;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M200 180 V520 A140 140 0 0 0 480 520 V180 M236 360 L460 500"/>
+      <glyph glyph-name="uni0938" unicode="&#x0938;" horiz-adv-x="740" d="M116 180H720 M660 180V820 M220 300 A110 110 0 1 0 220 520 L460 720 M340 480 H660"/>
+      <glyph glyph-name="uni0939" unicode="&#x0939;" horiz-adv-x="680" d="M116 180H636 M380 180 V300 A120 120 0 1 0 380 540 A120 120 0 1 1 380 780 M380 540 A75 75 0 1 0 460 615"/>
+      <glyph glyph-name="uni0901" unicode="&#x0901;" horiz-adv-x="300" d="M200 100 A140 80 0 0 0 480 100 M340 40 A20 20 0 1 0 340 80 A20 20 0 1 0 340 40"/>
+      <glyph glyph-name="uni0902" unicode="&#x0902;" horiz-adv-x="280" d="M340 60 A36 36 0 1 0 340 132 A36 36 0 1 0 340 60"/>
+      <glyph glyph-name="uni0903" unicode="&#x0903;" horiz-adv-x="340" d="M220 340 A36 36 0 1 0 220 412 A36 36 0 1 0 220 340 M220 580 A36 36 0 1 0 220 652 A36 36 0 1 0 220 580"/>
+      <glyph glyph-name="uni093C" unicode="&#x093C;" horiz-adv-x="280" d="M340 780 A32 32 0 1 0 340 844 A32 32 0 1 0 340 780"/>
+      <glyph glyph-name="uni093E" unicode="&#x093E;" horiz-adv-x="300" d="M40 180H280 M220 180V820"/>
+      <glyph glyph-name="uni093F" unicode="&#x093F;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M220 180 Q320 40 460 180"/>
+      <glyph glyph-name="uni0940" unicode="&#x0940;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M220 180 Q120 40 -20 180"/>
+      <glyph glyph-name="uni0941" unicode="&#x0941;" horiz-adv-x="280" d="M260 800 A80 80 0 1 1 260 960 H140"/>
+      <glyph glyph-name="uni0942" unicode="&#x0942;" horiz-adv-x="280" d="M260 800 A80 80 0 1 0 260 960 H380"/>
+      <glyph glyph-name="uni0943" unicode="&#x0943;" horiz-adv-x="280" d="M340 800 A90 90 0 1 0 220 920"/>
+      <glyph glyph-name="uni0944" unicode="&#x0944;" horiz-adv-x="280" d="M340 800 A85 85 0 1 0 220 900 M340 890 A85 85 0 1 0 220 990"/>
+      <glyph glyph-name="uni0945" unicode="&#x0945;" horiz-adv-x="280" d="M200 110 A120 70 0 0 0 440 110"/>
+      <glyph glyph-name="uni0946" unicode="&#x0946;" horiz-adv-x="280" d="M320 180 Q260 90 200 110"/>
+      <glyph glyph-name="uni0947" unicode="&#x0947;" horiz-adv-x="280" d="M340 180 Q240 50 120 50"/>
+      <glyph glyph-name="uni0948" unicode="&#x0948;" horiz-adv-x="280" d="M360 180 Q260 50 140 50 M420 180 Q320 30 200 50"/>
+      <glyph glyph-name="uni0949" unicode="&#x0949;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M100 110 A120 70 0 0 0 340 110"/>
+      <glyph glyph-name="uni094A" unicode="&#x094A;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M220 180 Q160 90 100 110"/>
+      <glyph glyph-name="uni094B" unicode="&#x094B;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M220 180 Q120 50 0 50"/>
+      <glyph glyph-name="uni094C" unicode="&#x094C;" horiz-adv-x="300" d="M40 180H280 M220 180V820 M220 180 Q140 50 20 50 M260 180 Q160 30 40 50"/>
+      <glyph glyph-name="uni094D" unicode="&#x094D;" horiz-adv-x="280" d="M240 800 L420 920"/>
+      <glyph glyph-name="uni0950" unicode="&#x0950;" horiz-adv-x="780" d="M180 260 A120 120 0 1 1 360 360 A135 135 0 1 1 200 660 M360 440 H520 A130 130 0 0 1 650 570 A110 110 0 0 1 480 680 M480 140 A140 80 0 0 0 700 140 M590 60 A24 24 0 1 0 590 108 A24 24 0 1 0 590 60"/>
+      <glyph glyph-name="uni0964" unicode="&#x0964;" horiz-adv-x="420" d="M340 180 V820"/>
+      <glyph glyph-name="uni0965" unicode="&#x0965;" horiz-adv-x="540" d="M260 180 V820 M420 180 V820"/>
+      <glyph glyph-name="uni0966" unicode="&#x0966;" horiz-adv-x="600" d="M340 300 A140 220 0 1 0 340 740 A140 220 0 1 0 340 300"/>
+      <glyph glyph-name="uni0967" unicode="&#x0967;" horiz-adv-x="600" d="M340 300 A100 100 0 1 1 260 460 L460 760"/>
+      <glyph glyph-name="uni0968" unicode="&#x0968;" horiz-adv-x="600" d="M220 380 A120 120 0 1 1 440 440 L220 680 L480 800"/>
+      <glyph glyph-name="uni0969" unicode="&#x0969;" horiz-adv-x="600" d="M220 320 A110 110 0 1 1 340 500 A125 125 0 1 1 200 720 L480 800"/>
+      <glyph glyph-name="uni096A" unicode="&#x096A;" horiz-adv-x="600" d="M440 300 L220 620 H500 M440 300 V800"/>
+      <glyph glyph-name="uni096B" unicode="&#x096B;" horiz-adv-x="600" d="M240 300 V500 A120 120 0 0 0 460 500 V300 M360 620 L460 800"/>
+      <glyph glyph-name="uni096C" unicode="&#x096C;" horiz-adv-x="600" d="M420 300 A110 110 0 1 0 260 460 A130 130 0 1 0 440 660"/>
+      <glyph glyph-name="uni096D" unicode="&#x096D;" horiz-adv-x="600" d="M220 300 H480 L300 780 M340 560 A90 90 0 1 0 340 740 A90 90 0 1 0 340 560"/>
+      <glyph glyph-name="uni096E" unicode="&#x096E;" horiz-adv-x="600" d="M460 300 L220 560 A130 130 0 1 0 440 740"/>
+      <glyph glyph-name="uni096F" unicode="&#x096F;" horiz-adv-x="600" d="M340 300 A110 110 0 1 0 340 520 A120 120 0 0 1 440 760"/>
+    </font>
+  </defs>
+</svg>

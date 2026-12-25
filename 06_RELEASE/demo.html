@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>देवलिपि (Devalipi) — Geometric Glyph Atlas &amp; Tester</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --card: #ffffff;
+      --ink: #161616;
+      --muted: #5c5c5c;
+      --line: #e2dfd7;
+      --accent: #1f4e79;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 20px;
+    }
+    header {
+      max-width: 1200px;
+      margin: 0 auto 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+    }
+    h1 { margin: 0; font-size: 1.4rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .tester {
+      max-width: 1200px;
+      margin: 0 auto 20px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+    input[type="text"] {
+      flex: 1 1 280px;
+      padding: 10px 12px;
+      font-size: 1.1rem;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+    label { font-size: 0.9rem; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+    .preview-strip {
+      min-height: 110px;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fff;
+    }
+    .preview-tile {
+      width: 72px;
+      height: 84px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+    }
+    .preview-tile object, .preview-tile img { width: 64px; height: 74px; pointer-events: none; }
+    .tabs {
+      max-width: 1200px;
+      margin: 0 auto 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    button.tab {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    button.tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .card img {
+      width: 100%;
+      height: 120px;
+      object-fit: contain;
+      background: #fff;
+      border: 1px solid #f0eee8;
+      border-radius: 4px;
+    }
+    .cap {
+      display: flex;
+      justify-content: space-between;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .char { font-size: 1rem; color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>देवलिपि (Devalipi) — Release Demo</h1>
+    <div class="meta" id="summary">Loading unicode_inventory.json…</div>
+  </header>
+
+  <section class="tester">
+    <div class="controls">
+      <input id="sampleText" type="text" value="अ आ इ ई उ ऊ क ख ग घ ङ क्ष त्र ज्ञ । ० १ २ ३" aria-label="Sample Devanagari text" />
+      <label>Guides <input id="toggleGuides" type="checkbox" checked /></label>
+    </div>
+    <div class="preview-strip" id="previewStrip"></div>
+  </section>
+
+  <nav class="tabs" id="tabs"></nav>
+  <main class="grid" id="grid"></main>
+
+  <script>
+    const state = { inventory: null, category: "all", byChar: new Map() };
+
+    async function init() {
+      const res = await fetch("../01_SPECIFICATION/unicode_inventory.json");
+      const inv = await res.json();
+      state.inventory = inv;
+
+      const cats = Object.keys(inv.glyphs || {});
+      let total = 0;
+      for (const cat of cats) {
+        for (const g of inv.glyphs[cat]) {
+          total += 1;
+          const key = g.char || g.sequence;
+          if (key && !state.byChar.has(key)) state.byChar.set(key, g);
+        }
+      }
+      document.getElementById("summary").textContent = `${total} glyphs • ${cats.length} categories`;
+
+      const tabsEl = document.getElementById("tabs");
+      for (const name of ["all", ...cats]) {
+        const btn = document.createElement("button");
+        btn.className = "tab" + (name === state.category ? " active" : "");
+        btn.textContent = name;
+        btn.onclick = () => {
+          state.category = name;
+          [...tabsEl.children].forEach(b => b.classList.toggle("active", b.textContent === name));
+          renderGrid();
+        };
+        tabsEl.appendChild(btn);
+      }
+
+      document.getElementById("sampleText").addEventListener("input", renderPreview);
+      document.getElementById("toggleGuides").addEventListener("change", renderGrid);
+      renderGrid();
+      renderPreview();
+    }
+
+    function glyphHref(relFile) {
+      return "../" + relFile.replace(/^\/+/, "");
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("grid");
+      grid.innerHTML = "";
+      const glyphs = state.inventory.glyphs || {};
+      const entries = state.category === "all"
+        ? Object.entries(glyphs).flatMap(([cat, list]) => list.map(g => ({ ...g, cat })))
+        : (glyphs[state.category] || []).map(g => ({ ...g, cat: state.category }));
+
+      for (const g of entries) {
+        const card = document.createElement("div");
+        card.className = "card";
+        const img = document.createElement("img");
+        img.src = glyphHref(g.file);
+        img.alt = g.unicode;
+        const cap = document.createElement("div");
+        cap.className = "cap";
+        cap.innerHTML = `<span class="char">${g.char || g.sequence || ""}</span><span>${g.unicode}</span>`;
+        const sub = document.createElement("div");
+        sub.className = "cap";
+        sub.textContent = `${g.cat} • adv=${g.advanceWidth}`;
+        card.append(img, cap, sub);
+        grid.appendChild(card);
+      }
+    }
+
+    function renderPreview() {
+      const strip = document.getElementById("previewStrip");
+      strip.innerHTML = "";
+      const text = document.getElementById("sampleText").value;
+      for (const ch of [...text]) {
+        if (ch.trim() === "") continue;
+        const g = state.byChar.get(ch);
+        const tile = document.createElement("div");
+        tile.className = "preview-tile";
+        tile.title = g ? `${ch} (${g.unicode})` : ch;
+        if (g) {
+          const img = document.createElement("img");
+          img.src = glyphHref(g.file);
+          img.alt = ch;
+          tile.appendChild(img);
+        } else {
+          tile.textContent = ch;
+        }
+        strip.appendChild(tile);
+      }
+    }
+
+    init().catch(err => {
+      document.getElementById("summary").textContent = "Serve repo over HTTP to load JSON: " + err.message;
+    });
+  </script>
+</body>
+</html>

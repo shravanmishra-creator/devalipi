@@ -8,9 +8,8 @@
     },
     {
       "path": "01_SPECIFICATION/unicode_inventory.json",
-      "bytes": 0,
-      "json_valid": false,
-      "json_error": "Expecting value: line 1 column 1 (char 0)"
+      "bytes": 17401,
+      "json_valid": true
     },
     {
       "path": "01_SPECIFICATION/typography_rules.md",
@@ -55,12 +54,20 @@
     {
       "path": "05_VALIDATION/visual_tests.py",
       "bytes": 0
+    },
+    {
+      "path": "06_RELEASE/Devalipi-Regular.svg",
+      "bytes": 13767
+    },
+    {
+      "path": "06_RELEASE/Devalipi-Regular.ttf",
+      "bytes": 21724
+    },
+    {
+      "path": "06_RELEASE/Devalipi-Regular.otf",
+      "bytes": 21724
     }
   ],
-  "missing": [
-    "06_RELEASE/Devalipi-Regular.svg",
-    "06_RELEASE/Devalipi-Regular.ttf",
-    "06_RELEASE/Devalipi-Regular.otf"
-  ],
+  "missing": [],
   "dirs_missing": []
 }
