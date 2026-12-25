@@ -1,0 +1,91 @@
+name: Devalipi CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fonttools and brotli
+        run: python -m pip install --upgrade pip fonttools brotli
+
+      - name: Validate JSON specs and inventory
+        run: |
+          python - << 'EOF'
+          import json
+          from pathlib import Path
+
+          for p in [
+              "01_SPECIFICATION/geometry.json",
+              "01_SPECIFICATION/unicode_inventory.json",
+              "04_SPACING/metrics.json",
+              "04_SPACING/anchors.json",
+              "06_RELEASE/build_manifest.json",
+          ]:
+              data = json.loads(Path(p).read_text(encoding="utf-8"))
+              assert isinstance(data, dict) and data, f"Empty or invalid JSON: {p}"
+
+          inv = json.loads(Path("01_SPECIFICATION/unicode_inventory.json").read_text(encoding="utf-8"))
+          glyphs = [g for items in inv.get("glyphs", {}).values() for g in items]
+          assert len(glyphs) == 94, f"Expected 94 glyphs, got {len(glyphs)}"
+          non_v3 = [g.get("unicode") for g in glyphs if g.get("status") != "geometric_v3"]
+          assert not non_v3, f"Found non-v3 glyphs: {non_v3}"
+          print(f"Verified {len(glyphs)} geometric_v3 glyphs.")
+          EOF
+
+      - name: Rebuild fonts and manifest bundle
+        run: |
+          python build_fonts_v2.py
+          python compile_devalipi.py
+
+      - name: Verify TTFont cmap and contours
+        run: |
+          python - << 'EOF'
+          from fontTools.ttLib import TTFont
+
+          font = TTFont("06_RELEASE/Devalipi-Regular.ttf")
+          cmap = font.getBestCmap() or {}
+          glyf = font["glyf"]
+          non_empty = sum(1 for g in font.getGlyphOrder() if glyf[g].numberOfContours > 0)
+          print(f"Mapped codepoints: {len(cmap)}, Non-empty glyphs: {non_empty}")
+          assert len(cmap) >= 88, f"Expected >= 88 mapped codepoints, got {len(cmap)}"
+          assert non_empty >= 89, f"Expected >= 89 non-empty glyphs, got {non_empty}"
+          EOF
+
+      - name: Verify release files exist
+        run: |
+          ls -lh \
+            06_RELEASE/demo.html \
+            06_RELEASE/Devalipi-Regular.svg \
+            06_RELEASE/Devalipi-Regular.ttf \
+            06_RELEASE/Devalipi-Regular.otf \
+            06_RELEASE/Devalipi-Regular.woff2 \
+            06_RELEASE/build_manifest.json \
+            06_RELEASE/DEVALIPI-bundle.zip
+
+      - name: Upload release bundle on tag push
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v4
+        with:
+          name: devalipi-release-${{ github.ref_name }}
+          path: |
+            06_RELEASE/demo.html
+            06_RELEASE/Devalipi-Regular.svg
+            06_RELEASE/Devalipi-Regular.ttf
+            06_RELEASE/Devalipi-Regular.otf
+            06_RELEASE/Devalipi-Regular.woff2
+            06_RELEASE/build_manifest.json
+            06_RELEASE/DEVALIPI-bundle.zip
