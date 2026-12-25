@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevaLipi v1.1.0-rc3 — Font Specimen & Style Demo</title>
+  <style>
+    /* =====================================================================
+       Design Tokens & Theme Variables (Zero External Dependencies)
+       ===================================================================== */
+    :root {
+      --bg: #f6f4ef;
+      --bg-elev: #ffffff;
+      --bg-subtle: #ede9e0;
+      --text: #161513;
+      --text-muted: #5c584f;
+      --border: #d8d2c5;
+      --accent: #b8421e;
+      --accent-soft: rgba(184, 66, 30, 0.12);
+      --ok: #1d7a46;
+      --ok-soft: rgba(29, 122, 70, 0.12);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 4px 20px rgba(22, 21, 19, 0.06);
+      --deva-font: "DevaLipi", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", "Lohit Devanagari", sans-serif;
+      --ui-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono-font: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --feat-settings: "nukt" 1, "akhn" 1, "rphf" 1, "half" 1, "blwf" 1, "pres" 1;
+    }
+
+    [data-theme="dark"] {
+      --bg: #111110;
+      --bg-elev: #1a1917;
+      --bg-subtle: #24221f;
+      --text: #f2efe9;
+      --text-muted: #a6a095;
+      --border: #33302b;
+      --accent: #e06d44;
+      --accent-soft: rgba(224, 109, 68, 0.16);
+      --ok: #4cc37f;
+      --ok-soft: rgba(76, 195, 127, 0.16);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--ui-font);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 0 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-deva {
+      font-family: var(--deva-font);
+      font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+      color: var(--accent);
+      font-feature-settings: var(--feat-settings);
+    }
+
+    .version-pill {
+      font-family: var(--mono-font);
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: var(--mono-font);
+    }
+
+    .status-badge.loaded {
+      background: var(--ok-soft);
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    button, .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-family: var(--ui-font);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    button:hover, .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Card surface */
+    .card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Drag & Drop Font Loader */
+    .dropzone {
+      border: 1.5px dashed var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--bg);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .dropzone.dragover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .dropzone-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .dropzone-info strong {
+      font-size: 0.92rem;
+    }
+
+    .dropzone-info span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    /* Controls Grid */
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .control-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .control-item label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+    }
+
+    .control-item label span {
+      font-family: var(--mono-font);
+      color: var(--text);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .toggle-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    /* Interactive Type Tester Area */
+    .tester-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .tester-wrap.split {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 760px) {
+      .tester-wrap.split {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .tester-pane-label {
+      font-family: var(--mono-font);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .tester-input {
+      width: 100%;
+      min-height: 170px;
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--deva-font);
+      font-size: 42px;
+      line-height: 1.45;
+      letter-spacing: 0em;
+      font-feature-settings: var(--feat-settings);
+      resize: vertical;
+      outline: none;
+    }
+
+    .tester-input:focus {
+      border-color: var(--accent);
+    }
+
+    .tester-fallback {
+      font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", var(--mono-font);
+      opacity: 0.9;
+    }
+
+    /* OpenType Features Panel */
+    .fea-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .fea-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .fea-chip:hover {
+      border-color: var(--accent);
+    }
+
+    .fea-chip input {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .fea-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .fea-tag {
+      font-family: var(--mono-font);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .fea-desc {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    /* Style Showcase Cards */
+    .styles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .style-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .style-card.high-contrast {
+      background: #0b0b0a;
+      color: #ffffff;
+      border-color: #2f2f2b;
+    }
+
+    .style-card.high-contrast .style-meta,
+    .style-card.high-contrast .style-sub {
+      color: #c8c4bc;
+    }
+
+    .style-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--mono-font);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    .style-sample {
+      font-family: var(--deva-font);
+      font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+      line-height: 1.4;
+      font-feature-settings: var(--feat-settings);
+      word-break: break-word;
+    }
+
+    .style-sub {
+      font-family: var(--deva-font);
+      font-size: 1rem;
+      color: var(--text-muted);
+      font-feature-settings: var(--feat-settings);
+    }
+
+    /* Glyph Matrix Grid */
+    .glyph-group {
+      margin-bottom: 18px;
+    }
+
+    .glyph-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .glyph-group h3 {
+      margin: 0 0 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .glyph-group h3 span {
+      font-family: var(--mono-font);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .glyph-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+      gap: 8px;
+    }
+
+    .glyph-cell {
+      position: relative;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      padding: 10px 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+    }
+
+    .glyph-cell:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .glyph-char {
+      font-family: var(--deva-font);
+      font-size: 1.75rem;
+      line-height: 1.25;
+      font-feature-settings: var(--feat-settings);
+    }
+
+    .glyph-cp {
+      font-family: var(--mono-font);
+      font-size: 0.64rem;
+      color: var(--text-muted);
+    }
+
+    .glyph-name {
+      font-family: var(--mono-font);
+      font-size: 0.58rem;
+      color: var(--accent);
+      word-break: break-all;
+      line-height: 1.15;
+    }
+
+    /* Toast / Message Box (no alert()) */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999;
+      box-shadow: var(--shadow);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding: 16px 0 32px;
+      font-family: var(--mono-font);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <h1>DevaLipi</h1>
+        <span class="brand-deva">देवलिपि</span>
+        <span class="version-pill">v1.1.0-rc3</span>
+      </div>
+      <div class="header-actions">
+        <div id="fontStatus" class="status-badge" title="Current active font family">
+          <span class="status-dot"></span>
+          <span id="fontStatusText">Fallback: System Devanagari</span>
+        </div>
+        <button id="themeToggle" type="button" aria-label="Toggle dark and light theme">
+          <span id="themeIcon">◐</span>
+          <span id="themeLabel">Dark Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 1. Live Font Loader -->
+    <section class="card">
+      <div class="section-title">
+        <span>Live Font Loader (CSS FontFace API)</span>
+        <span style="font-family: var(--mono-font); font-weight: 500;">TTF / OTF / WOFF / WOFF2</span>
+      </div>
+      <div id="dropzone" class="dropzone">
+        <div class="dropzone-info">
+          <strong id="loaderTitle">Drop <code>Devalipi-v1.1.0-rc3.ttf</code> or <code>Devalipi-Regular.ttf</code> here</strong>
+          <span id="loaderSub">Loaded 100% locally in your browser — no files are uploaded.</span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <label for="fontFileInput" class="btn">Choose Font File</label>
+          <input id="fontFileInput" type="file" accept=".ttf,.otf,.woff,.woff2" />
+          <button id="resetFontBtn" type="button">Reset Fallback</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Type Tester -->
+    <section class="card">
+      <div class="section-title">
+        <span>Interactive Type Tester</span>
+        <span id="testerSummary" style="font-family: var(--mono-font); font-weight: 500;">42px · 1.45 · 0.00em</span>
+      </div>
+
+      <div class="controls-grid">
+        <div class="control-item">
+          <label for="sizeSlider">Font Size <span id="sizeVal">42px</span></label>
+          <input id="sizeSlider" type="range" min="16" max="140" step="1" value="42" />
+        </div>
+        <div class="control-item">
+          <label for="lhSlider">Line Height <span id="lhVal">1.45</span></label>
+          <input id="lhSlider" type="range" min="1.0" max="2.2" step="0.05" value="1.45" />
+        </div>
+        <div class="control-item">
+          <label for="lsSlider">Letter Spacing <span id="lsVal">0.00em</span></label>
+          <input id="lsSlider" type="range" min="-0.05" max="0.25" step="0.01" value="0" />
+        </div>
+      </div>
+
+      <div class="toggle-row" role="group" aria-label="Style toggles">
+        <button type="button" class="style-toggle active" data-weight="400" data-style="normal">Regular (400)</button>
+        <button type="button" class="style-toggle" data-weight="500" data-style="normal">Medium (500)</button>
+        <button type="button" class="style-toggle" data-weight="700" data-style="normal">Simulated Bold (700)</button>
+        <button type="button" class="style-toggle" data-weight="400" data-style="italic">Italic / Oblique</button>
+        <button type="button" id="compareBtn">Compare System Fallback</button>
+      </div>
+
+      <div id="testerWrap" class="tester-wrap">
+        <div>
+          <div class="tester-pane-label">DevaLipi Live Preview (editable)</div>
+          <textarea id="testerInput" class="tester-input" spellcheck="false">संस्कृतं नाम दैवी वाक्
+अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ
+क ख ग क्ष त्र ज्ञ श्र
+क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़
+०१२३४५६७८९ । ॥ ॰ ॐ ऽ</textarea>
+        </div>
+        <div id="fallbackPane" style="display:none;">
+          <div class="tester-pane-label">System Devanagari Fallback (read-only mirror)</div>
+          <textarea id="testerFallback" class="tester-input tester-fallback" readonly></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OpenType Feature Toggles -->
+    <section class="card">
+      <div class="section-title">
+        <span>OpenType Feature Toggles (<code>font-feature-settings</code>)</span>
+        <span id="feaReadout" style="font-family: var(--mono-font); font-weight: 500;">"nukt" 1, "akhn" 1, "rphf" 1, "half" 1, "blwf" 1, "pres" 1</span>
+      </div>
+      <div class="fea-grid" id="feaGrid">
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="nukt" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">nukt</span>
+            <span class="fea-desc">Nukta forms (क़–य़)</span>
+          </div>
+        </label>
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="akhn" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">akhn</span>
+            <span class="fea-desc">Akhand (क्ष त्र ज्ञ श्र)</span>
+          </div>
+        </label>
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="rphf" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">rphf</span>
+            <span class="fea-desc">Reph form (र्)</span>
+          </div>
+        </label>
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="half" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">half</span>
+            <span class="fea-desc">Half forms (क्–ह्)</span>
+          </div>
+        </label>
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="blwf" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">blwf</span>
+            <span class="fea-desc">Below-base forms</span>
+          </div>
+        </label>
+        <label class="fea-chip">
+          <input type="checkbox" data-tag="pres" checked />
+          <div class="fea-meta">
+            <span class="fea-tag">pres</span>
+            <span class="fea-desc">Pre-base subs</span>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- 4. Available Font Styles & Weights Showcase -->
+    <section class="card">
+      <div class="section-title">
+        <span>Available Font Styles & Weights Showcase</span>
+        <span style="font-family: var(--mono-font); font-weight: 500;">Sanskrit & Hindi Specimen</span>
+      </div>
+      <div class="styles-grid">
+        <div class="style-card">
+          <div class="style-meta"><span>Regular</span><span>400 · Normal</span></div>
+          <div class="style-sample" style="font-weight:400;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:400;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ</div>
+        </div>
+        <div class="style-card">
+          <div class="style-meta"><span>Medium</span><span>500 · Normal</span></div>
+          <div class="style-sample" style="font-weight:500;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:500;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ</div>
+        </div>
+        <div class="style-card">
+          <div class="style-meta"><span>SemiBold</span><span>600 · Normal</span></div>
+          <div class="style-sample" style="font-weight:600;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:600;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ</div>
+        </div>
+        <div class="style-card">
+          <div class="style-meta"><span>Bold</span><span>700 · Normal</span></div>
+          <div class="style-sample" style="font-weight:700;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:700;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ</div>
+        </div>
+        <div class="style-card">
+          <div class="style-meta"><span>Oblique / Italic</span><span>400 · Italic</span></div>
+          <div class="style-sample" style="font-weight:400; font-style:italic;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:400; font-style:italic;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ</div>
+        </div>
+        <div class="style-card">
+          <div class="style-meta"><span>Tracking Display</span><span>500 · +0.12em</span></div>
+          <div class="style-sample" style="font-weight:500; letter-spacing:0.12em;">देवलिपि १.१</div>
+          <div class="style-sub" style="font-weight:500; letter-spacing:0.1em;">क्ष त्र ज्ञ श्र · क़ ख़ ग़ ज़</div>
+        </div>
+        <div class="style-card high-contrast">
+          <div class="style-meta"><span>High-Contrast Print</span><span>400 · Inverted</span></div>
+          <div class="style-sample" style="font-weight:400;">संस्कृतं नाम दैवी वाक्</div>
+          <div class="style-sub" style="font-weight:400;">अ आ इ ई उ ऊ ऋ ऌ ॠ ॡ · ॐ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Character & Glyph Matrix Grid -->
+    <section class="card">
+      <div class="section-title">
+        <span>Character & Glyph Matrix Grid</span>
+        <span style="font-family: var(--mono-font); font-weight: 500;">Click any glyph to copy</span>
+      </div>
+      <div id="glyphMatrix"></div>
+    </section>
+
+    <footer>
+      DevaLipi v1.1.0-rc3 Specimen · Self-contained offline HTML5 · Click any glyph card to copy character
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* -------------------- Theme Toggle -------------------- */
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+
+      function setTheme(theme) {
+        htmlEl.setAttribute("data-theme", theme);
+        themeLabel.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        setTheme(next);
+      });
+
+      /* -------------------- Toast Helper -------------------- */
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+      }
+
+      /* -------------------- Live Font Loader -------------------- */
+      const dropzone = document.getElementById("dropzone");
+      const fileInput = document.getElementById("fontFileInput");
+      const resetFontBtn = document.getElementById("resetFontBtn");
+      const fontStatus = document.getElementById("fontStatus");
+      const fontStatusText = document.getElementById("fontStatusText");
+      const loaderTitle = document.getElementById("loaderTitle");
+      const loaderSub = document.getElementById("loaderSub");
+      let activeFontFace = null;
+
+      async function loadLocalFont(file) {
+        if (!file) return;
+        try {
+          const buf = await file.arrayBuffer();
+          const familyName = "DevaLipiLive";
+          const face = new FontFace(familyName, buf);
+          await face.load();
+          if (activeFontFace) {
+            document.fonts.delete(activeFontFace);
+          }
+          document.fonts.add(face);
+          activeFontFace = face;
+          document.documentElement.style.setProperty(
+            "--deva-font",
+            `"${familyName}", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", sans-serif`
+          );
+          fontStatus.classList.add("loaded");
+          fontStatusText.textContent = `Loaded: ${file.name}`;
+          loaderTitle.textContent = `Active Font: ${file.name}`;
+          loaderSub.textContent = `${(file.size / 1024).toFixed(1)} KB · Rendering live via CSS FontFace API`;
+          showToast(`Loaded ${file.name}`);
+        } catch (err) {
+          console.error(err);
+          showToast("Could not load font file");
+        }
+      }
+
+      fileInput.addEventListener("change", (e) => {
+        if (e.target.files && e.target.files[0]) {
+          loadLocalFont(e.target.files[0]);
+        }
+      });
+
+      ["dragenter", "dragover"].forEach((evt) => {
+        dropzone.addEventListener(evt, (e) => {
+          e.preventDefault();
+          dropzone.classList.add("dragover");
+        });
+      });
+
+      ["dragleave", "drop"].forEach((evt) => {
+        dropzone.addEventListener(evt, (e) => {
+          e.preventDefault();
+          dropzone.classList.remove("dragover");
+        });
+      });
+
+      dropzone.addEventListener("drop", (e) => {
+        const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+        if (file) loadLocalFont(file);
+      });
+
+      resetFontBtn.addEventListener("click", () => {
+        if (activeFontFace) {
+          document.fonts.delete(activeFontFace);
+          activeFontFace = null;
+        }
+        document.documentElement.style.setProperty(
+          "--deva-font",
+          `"DevaLipi", "Noto Sans Devanagari", "Kohinoor Devanagari", "Mangal", "Lohit Devanagari", sans-serif`
+        );
+        fontStatus.classList.remove("loaded");
+        fontStatusText.textContent = "Fallback: System Devanagari";
+        loaderTitle.innerHTML = 'Drop <code>Devalipi-v1.1.0-rc3.ttf</code> or <code>Devalipi-Regular.ttf</code> here';
+        loaderSub.textContent = "Loaded 100% locally in your browser — no files are uploaded.";
+        fileInput.value = "";
+        showToast("Reset to system fallback");
+      });
+
+      /* -------------------- Type Tester Controls -------------------- */
+      const sizeSlider = document.getElementById("sizeSlider");
+      const lhSlider = document.getElementById("lhSlider");
+      const lsSlider = document.getElementById("lsSlider");
+      const sizeVal = document.getElementById("sizeVal");
+      const lhVal = document.getElementById("lhVal");
+      const lsVal = document.getElementById("lsVal");
+      const testerSummary = document.getElementById("testerSummary");
+      const testerInput = document.getElementById("testerInput");
+      const testerFallback = document.getElementById("testerFallback");
+      const testerWrap = document.getElementById("testerWrap");
+      const fallbackPane = document.getElementById("fallbackPane");
+      const compareBtn = document.getElementById("compareBtn");
+      const styleToggles = document.querySelectorAll(".style-toggle");
+
+      function syncTesterStyles() {
+        const sz = `${sizeSlider.value}px`;
+        const lh = lhSlider.value;
+        const ls = `${parseFloat(lsSlider.value).toFixed(2)}em`;
+        sizeVal.textContent = sz;
+        lhVal.textContent = lh;
+        lsVal.textContent = ls;
+        testerSummary.textContent = `${sz} · ${lh} · ${ls}`;
+        [testerInput, testerFallback].forEach((el) => {
+          el.style.fontSize = sz;
+          el.style.lineHeight = lh;
+          el.style.letterSpacing = ls;
+        });
+      }
+
+      [sizeSlider, lhSlider, lsSlider].forEach((s) => s.addEventListener("input", syncTesterStyles));
+      testerInput.addEventListener("input", () => {
+        testerFallback.value = testerInput.value;
+      });
+      testerFallback.value = testerInput.value;
+      syncTesterStyles();
+
+      styleToggles.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          styleToggles.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const w = btn.getAttribute("data-weight");
+          const st = btn.getAttribute("data-style");
+          [testerInput, testerFallback].forEach((el) => {
+            el.style.fontWeight = w;
+            el.style.fontStyle = st;
+          });
+        });
+      });
+
+      compareBtn.addEventListener("click", () => {
+        const isSplit = testerWrap.classList.toggle("split");
+        fallbackPane.style.display = isSplit ? "block" : "none";
+        compareBtn.classList.toggle("active", isSplit);
+        if (isSplit) testerFallback.value = testerInput.value;
+      });
+
+      /* -------------------- OpenType Feature Toggles -------------------- */
+      const feaCheckboxes = document.querySelectorAll('#feaGrid input[type="checkbox"]');
+      const feaReadout = document.getElementById("feaReadout");
+
+      function updateFeatures() {
+        const parts = [];
+        feaCheckboxes.forEach((cb) => {
+          parts.push(`"${cb.dataset.tag}" ${cb.checked ? 1 : 0}`);
+        });
+        const cssVal = parts.join(", ");
+        document.documentElement.style.setProperty("--feat-settings", cssVal);
+        feaReadout.textContent = cssVal;
+      }
+
+      feaCheckboxes.forEach((cb) => cb.addEventListener("change", updateFeatures));
+
+      /* -------------------- Character & Glyph Matrix Grid -------------------- */
+      const GLYPH_GROUPS = [
+        {
+          title: "Independent Vowels",
+          range: "U+0905–U+0914, U+0960–U+0961",
+          items: [
+            ["अ","U+0905","uni0905"],["आ","U+0906","uni0906"],["इ","U+0907","uni0907"],["ई","U+0908","uni0908"],
+            ["उ","U+0909","uni0909"],["ऊ","U+090A","uni090A"],["ऋ","U+090B","uni090B"],["ऌ","U+090C","uni090C"],
+            ["ऍ","U+090D","uni090D"],["ऎ","U+090E","uni090E"],["ए","U+090F","uni090F"],["ऐ","U+0910","uni0910"],
+            ["ऑ","U+0911","uni0911"],["ऒ","U+0912","uni0912"],["ओ","U+0913","uni0913"],["औ","U+0914","uni0914"],
+            ["ॠ","U+0960","uni0960"],["ॡ","U+0961","uni0961"]
+          ]
+        },
+        {
+          title: "Consonants",
+          range: "U+0915–U+0939",
+          items: [
+            ["क","U+0915","uni0915"],["ख","U+0916","uni0916"],["ग","U+0917","uni0917"],["घ","U+0918","uni0918"],["ङ","U+0919","uni0919"],
+            ["च","U+091A","uni091A"],["छ","U+091B","uni091B"],["ज","U+091C","uni091C"],["झ","U+091D","uni091D"],["ञ","U+091E","uni091E"],
+            ["ट","U+091F","uni091F"],["ठ","U+0920","uni0920"],["ड","U+0921","uni0921"],["ढ","U+0922","uni0922"],["ण","U+0923","uni0923"],
+            ["त","U+0924","uni0924"],["थ","U+0925","uni0925"],["द","U+0926","uni0926"],["ध","U+0927","uni0927"],["न","U+0928","uni0928"],
+            ["प","U+092A","uni092A"],["फ","U+092B","uni092B"],["ब","U+092C","uni092C"],["भ","U+092D","uni092D"],["म","U+092E","uni092E"],
+            ["य","U+092F","uni092F"],["र","U+0930","uni0930"],["ल","U+0932","uni0932"],["ळ","U+0933","uni0933"],["व","U+0935","uni0935"],
+            ["श","U+0936","uni0936"],["ष","U+0937","uni0937"],["स","U+0938","uni0938"],["ह","U+0939","uni0939"]
+          ]
+        },
+        {
+          title: "Nukta Composites (nukt)",
+          range: "Base + U+093C",
+          items: [
+            ["क़","U+0915+093C","uni0915_093C"],["ख़","U+0916+093C","uni0916_093C"],
+            ["ग़","U+0917+093C","uni0917_093C"],["ज़","U+091C+093C","uni091C_093C"],
+            ["ड़","U+0921+093C","uni0921_093C"],["ढ़","U+0922+093C","uni0922_093C"],
+            ["फ़","U+092B+093C","uni092B_093C"],["य़","U+092F+093C","uni092F_093C"]
+          ]
+        },
+        {
+          title: "Akhand Ligatures (akhn)",
+          range: "Consonant + U+094D + Consonant",
+          items: [
+            ["क्ष","0915+094D+0937","uni0915_094D_0937"],
+            ["त्र","0924+094D+0930","uni0924_094D_0930"],
+            ["ज्ञ","091C+094D+091E","uni091C_094D_091E"],
+            ["श्र","0936+094D+0930","uni0936_094D_0930"]
+          ]
+        },
+        {
+          title: "Matras & Marks",
+          range: "U+093C–U+094D, U+0962–U+0963",
+          items: [
+            ["़","U+093C","uni093C"],["ा","U+093E","uni093E"],["ि","U+093F","uni093F"],["ी","U+0940","uni0940"],
+            ["ु","U+0941","uni0941"],["ू","U+0942","uni0942"],["ृ","U+0943","uni0943"],["ॄ","U+0944","uni0944"],
+            ["ॅ","U+0945","uni0945"],["ॆ","U+0946","uni0946"],["े","U+0947","uni0947"],["ै","U+0948","uni0948"],
+            ["ॉ","U+0949","uni0949"],["ॊ","U+094A","uni094A"],["ो","U+094B","uni094B"],["ौ","U+094C","uni094C"],
+            ["्","U+094D","uni094D"],["ॢ","U+0962","uni0962"],["ॣ","U+0963","uni0963"]
+          ]
+        },
+        {
+          title: "Digits",
+          range: "U+0966–U+096F",
+          items: [
+            ["०","U+0966","uni0966"],["१","U+0967","uni0967"],["२","U+0968","uni0968"],["३","U+0969","uni0969"],["४","U+096A","uni096A"],
+            ["५","U+096B","uni096B"],["६","U+096C","uni096C"],["७","U+096D","uni096D"],["८","U+096E","uni096E"],["९","U+096F","uni096F"]
+          ]
+        },
+        {
+          title: "Punctuation & Sacred Symbols",
+          range: "U+093D, U+0950, U+0964–U+0965, U+0970",
+          items: [
+            ["।","U+0964","uni0964"],["॥","U+0965","uni0965"],["॰","U+0970","uni0970"],
+            ["ॐ","U+0950","uni0950"],["ऽ","U+093D","uni093D"]
+          ]
+        }
+      ];
+
+      const matrixEl = document.getElementById("glyphMatrix");
+      function copyText(str) {
+        const ta = document.createElement("textarea");
+        ta.value = str;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(`Copied: ${str}`);
+        } catch (e) {
+          showToast("Copy failed");
+        }
+        document.body.removeChild(ta);
+      }
+
+      GLYPH_GROUPS.forEach((group) => {
+        const wrap = document.createElement("div");
+        wrap.className = "glyph-group";
+        const heading = document.createElement("h3");
+        heading.innerHTML = `${group.title} <span>${group.range}</span>`;
+        wrap.appendChild(heading);
+
+        const grid = document.createElement("div");
+        grid.className = "glyph-grid";
+        group.items.forEach(([ch, cp, gname]) => {
+          const cell = document.createElement("button");
+          cell.type = "button";
+          cell.className = "glyph-cell";
+          cell.title = `${ch} · ${cp} · ${gname}`;
+          cell.innerHTML = `
+            <span class="glyph-char">${ch}</span>
+            <span class="glyph-cp">${cp}</span>
+            <span class="glyph-name">${gname}</span>
+          `;
+          cell.addEventListener("click", () => copyText(ch));
+          grid.appendChild(cell);
+        });
+
+        wrap.appendChild(grid);
+        matrixEl.appendChild(wrap);
+      });
+    })();
+  </script>
+</body>
+</html>
