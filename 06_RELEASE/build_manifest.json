@@ -1,0 +1,66 @@
+{
+  "files": [
+    {
+      "path": "01_SPECIFICATION/geometry.json",
+      "bytes": 0,
+      "json_valid": false,
+      "json_error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "path": "01_SPECIFICATION/unicode_inventory.json",
+      "bytes": 0,
+      "json_valid": false,
+      "json_error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "path": "01_SPECIFICATION/typography_rules.md",
+      "bytes": 0
+    },
+    {
+      "path": "03_GEOMETRY/circles.svg",
+      "bytes": 0
+    },
+    {
+      "path": "03_GEOMETRY/curves.svg",
+      "bytes": 0
+    },
+    {
+      "path": "03_GEOMETRY/shirorekha.svg",
+      "bytes": 0
+    },
+    {
+      "path": "03_GEOMETRY/construction_grid.svg",
+      "bytes": 0
+    },
+    {
+      "path": "04_SPACING/metrics.json",
+      "bytes": 0,
+      "json_valid": false,
+      "json_error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "path": "04_SPACING/anchors.json",
+      "bytes": 0,
+      "json_valid": false,
+      "json_error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "path": "05_VALIDATION/unicode_tests.py",
+      "bytes": 0
+    },
+    {
+      "path": "05_VALIDATION/geometry_tests.py",
+      "bytes": 0
+    },
+    {
+      "path": "05_VALIDATION/visual_tests.py",
+      "bytes": 0
+    }
+  ],
+  "missing": [
+    "06_RELEASE/Devalipi-Regular.svg",
+    "06_RELEASE/Devalipi-Regular.ttf",
+    "06_RELEASE/Devalipi-Regular.otf"
+  ],
+  "dirs_missing": []
+}
