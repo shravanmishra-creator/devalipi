@@ -1,0 +1,679 @@
+{
+  "script": "Devanagari",
+  "glyphs": {
+    "vowels": [
+      {
+        "unicode": "U+0905",
+        "char": "अ",
+        "file": "02_GLYPHS/vowels/U+0905.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0906",
+        "char": "आ",
+        "file": "02_GLYPHS/vowels/U+0906.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0907",
+        "char": "इ",
+        "file": "02_GLYPHS/vowels/U+0907.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0908",
+        "char": "ई",
+        "file": "02_GLYPHS/vowels/U+0908.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0909",
+        "char": "उ",
+        "file": "02_GLYPHS/vowels/U+0909.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090A",
+        "char": "ऊ",
+        "file": "02_GLYPHS/vowels/U+090A.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090B",
+        "char": "ऋ",
+        "file": "02_GLYPHS/vowels/U+090B.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090C",
+        "char": "ऌ",
+        "file": "02_GLYPHS/vowels/U+090C.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090D",
+        "char": "ऍ",
+        "file": "02_GLYPHS/vowels/U+090D.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090E",
+        "char": "ऎ",
+        "file": "02_GLYPHS/vowels/U+090E.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+090F",
+        "char": "ए",
+        "file": "02_GLYPHS/vowels/U+090F.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0910",
+        "char": "ऐ",
+        "file": "02_GLYPHS/vowels/U+0910.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0911",
+        "char": "ऑ",
+        "file": "02_GLYPHS/vowels/U+0911.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0912",
+        "char": "ऒ",
+        "file": "02_GLYPHS/vowels/U+0912.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0913",
+        "char": "ओ",
+        "file": "02_GLYPHS/vowels/U+0913.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0914",
+        "char": "औ",
+        "file": "02_GLYPHS/vowels/U+0914.svg",
+        "advanceWidth": 860,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0960",
+        "char": "ॠ",
+        "file": "02_GLYPHS/vowels/U+0960.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0961",
+        "char": "ॡ",
+        "file": "02_GLYPHS/vowels/U+0961.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      }
+    ],
+    "consonants": [
+      {
+        "unicode": "U+0915",
+        "char": "क",
+        "file": "02_GLYPHS/consonants/U+0915.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0916",
+        "char": "ख",
+        "file": "02_GLYPHS/consonants/U+0916.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0917",
+        "char": "ग",
+        "file": "02_GLYPHS/consonants/U+0917.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0918",
+        "char": "घ",
+        "file": "02_GLYPHS/consonants/U+0918.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0919",
+        "char": "ङ",
+        "file": "02_GLYPHS/consonants/U+0919.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091A",
+        "char": "च",
+        "file": "02_GLYPHS/consonants/U+091A.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091B",
+        "char": "छ",
+        "file": "02_GLYPHS/consonants/U+091B.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091C",
+        "char": "ज",
+        "file": "02_GLYPHS/consonants/U+091C.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091D",
+        "char": "झ",
+        "file": "02_GLYPHS/consonants/U+091D.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091E",
+        "char": "ञ",
+        "file": "02_GLYPHS/consonants/U+091E.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+091F",
+        "char": "ट",
+        "file": "02_GLYPHS/consonants/U+091F.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0920",
+        "char": "ठ",
+        "file": "02_GLYPHS/consonants/U+0920.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0921",
+        "char": "ड",
+        "file": "02_GLYPHS/consonants/U+0921.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0922",
+        "char": "ढ",
+        "file": "02_GLYPHS/consonants/U+0922.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0923",
+        "char": "ण",
+        "file": "02_GLYPHS/consonants/U+0923.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0924",
+        "char": "त",
+        "file": "02_GLYPHS/consonants/U+0924.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0925",
+        "char": "थ",
+        "file": "02_GLYPHS/consonants/U+0925.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0926",
+        "char": "द",
+        "file": "02_GLYPHS/consonants/U+0926.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0927",
+        "char": "ध",
+        "file": "02_GLYPHS/consonants/U+0927.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0928",
+        "char": "न",
+        "file": "02_GLYPHS/consonants/U+0928.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0929",
+        "char": "ऩ",
+        "file": "02_GLYPHS/consonants/U+0929.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092A",
+        "char": "प",
+        "file": "02_GLYPHS/consonants/U+092A.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092B",
+        "char": "फ",
+        "file": "02_GLYPHS/consonants/U+092B.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092C",
+        "char": "ब",
+        "file": "02_GLYPHS/consonants/U+092C.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092D",
+        "char": "भ",
+        "file": "02_GLYPHS/consonants/U+092D.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092E",
+        "char": "म",
+        "file": "02_GLYPHS/consonants/U+092E.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+092F",
+        "char": "य",
+        "file": "02_GLYPHS/consonants/U+092F.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0930",
+        "char": "र",
+        "file": "02_GLYPHS/consonants/U+0930.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0931",
+        "char": "ऱ",
+        "file": "02_GLYPHS/consonants/U+0931.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0932",
+        "char": "ल",
+        "file": "02_GLYPHS/consonants/U+0932.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0933",
+        "char": "ळ",
+        "file": "02_GLYPHS/consonants/U+0933.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0934",
+        "char": "ऴ",
+        "file": "02_GLYPHS/consonants/U+0934.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0935",
+        "char": "व",
+        "file": "02_GLYPHS/consonants/U+0935.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0936",
+        "char": "श",
+        "file": "02_GLYPHS/consonants/U+0936.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0937",
+        "char": "ष",
+        "file": "02_GLYPHS/consonants/U+0937.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0938",
+        "char": "स",
+        "file": "02_GLYPHS/consonants/U+0938.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0939",
+        "char": "ह",
+        "file": "02_GLYPHS/consonants/U+0939.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      }
+    ],
+    "matras": [
+      {
+        "unicode": "U+0901",
+        "char": "ँ",
+        "file": "02_GLYPHS/matras/U+0901.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0902",
+        "char": "ं",
+        "file": "02_GLYPHS/matras/U+0902.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0903",
+        "char": "ः",
+        "file": "02_GLYPHS/matras/U+0903.svg",
+        "advanceWidth": 340,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+093C",
+        "char": "़",
+        "file": "02_GLYPHS/matras/U+093C.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+093E",
+        "char": "ा",
+        "file": "02_GLYPHS/matras/U+093E.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+093F",
+        "char": "ि",
+        "file": "02_GLYPHS/matras/U+093F.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0940",
+        "char": "ी",
+        "file": "02_GLYPHS/matras/U+0940.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0941",
+        "char": "ु",
+        "file": "02_GLYPHS/matras/U+0941.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0942",
+        "char": "ू",
+        "file": "02_GLYPHS/matras/U+0942.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0943",
+        "char": "ृ",
+        "file": "02_GLYPHS/matras/U+0943.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0944",
+        "char": "ॄ",
+        "file": "02_GLYPHS/matras/U+0944.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0945",
+        "char": "ॅ",
+        "file": "02_GLYPHS/matras/U+0945.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0946",
+        "char": "ॆ",
+        "file": "02_GLYPHS/matras/U+0946.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0947",
+        "char": "े",
+        "file": "02_GLYPHS/matras/U+0947.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0948",
+        "char": "ै",
+        "file": "02_GLYPHS/matras/U+0948.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0949",
+        "char": "ॉ",
+        "file": "02_GLYPHS/matras/U+0949.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+094A",
+        "char": "ॊ",
+        "file": "02_GLYPHS/matras/U+094A.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+094B",
+        "char": "ो",
+        "file": "02_GLYPHS/matras/U+094B.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+094C",
+        "char": "ौ",
+        "file": "02_GLYPHS/matras/U+094C.svg",
+        "advanceWidth": 300,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+094D",
+        "char": "्",
+        "file": "02_GLYPHS/matras/U+094D.svg",
+        "advanceWidth": 280,
+        "status": "geometric_v3"
+      }
+    ],
+    "punctuation": [
+      {
+        "unicode": "U+0950",
+        "char": "ॐ",
+        "file": "02_GLYPHS/punctuation/U+0950.svg",
+        "advanceWidth": 780,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0964",
+        "char": "।",
+        "file": "02_GLYPHS/punctuation/U+0964.svg",
+        "advanceWidth": 420,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0965",
+        "char": "॥",
+        "file": "02_GLYPHS/punctuation/U+0965.svg",
+        "advanceWidth": 540,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0966",
+        "char": "०",
+        "file": "02_GLYPHS/punctuation/U+0966.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0967",
+        "char": "१",
+        "file": "02_GLYPHS/punctuation/U+0967.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0968",
+        "char": "२",
+        "file": "02_GLYPHS/punctuation/U+0968.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+0969",
+        "char": "३",
+        "file": "02_GLYPHS/punctuation/U+0969.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096A",
+        "char": "४",
+        "file": "02_GLYPHS/punctuation/U+096A.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096B",
+        "char": "५",
+        "file": "02_GLYPHS/punctuation/U+096B.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096C",
+        "char": "६",
+        "file": "02_GLYPHS/punctuation/U+096C.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096D",
+        "char": "७",
+        "file": "02_GLYPHS/punctuation/U+096D.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096E",
+        "char": "८",
+        "file": "02_GLYPHS/punctuation/U+096E.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      },
+      {
+        "unicode": "U+096F",
+        "char": "९",
+        "file": "02_GLYPHS/punctuation/U+096F.svg",
+        "advanceWidth": 600,
+        "status": "geometric_v3"
+      }
+    ],
+    "conjuncts": [
+      {
+        "name": "ksha",
+        "sequence": "क्ष",
+        "unicode": "U+0915_U+094D_U+0937",
+        "file": "02_GLYPHS/conjuncts/ksha.svg",
+        "advanceWidth": 800,
+        "status": "geometric_v3"
+      },
+      {
+        "name": "tra",
+        "sequence": "त्र",
+        "unicode": "U+0924_U+094D_U+0930",
+        "file": "02_GLYPHS/conjuncts/tra.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      },
+      {
+        "name": "jnya",
+        "sequence": "ज्ञ",
+        "unicode": "U+091C_U+094D_U+091E",
+        "file": "02_GLYPHS/conjuncts/jnya.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "name": "shra",
+        "sequence": "श्र",
+        "unicode": "U+0936_U+094D_U+0930",
+        "file": "02_GLYPHS/conjuncts/shra.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "name": "dya",
+        "sequence": "द्य",
+        "unicode": "U+0926_U+094D_U+092F",
+        "file": "02_GLYPHS/conjuncts/dya.svg",
+        "advanceWidth": 740,
+        "status": "geometric_v3"
+      },
+      {
+        "name": "dva",
+        "sequence": "द्व",
+        "unicode": "U+0926_U+094D_U+0935",
+        "file": "02_GLYPHS/conjuncts/dva.svg",
+        "advanceWidth": 680,
+        "status": "geometric_v3"
+      }
+    ]
+  }
+}

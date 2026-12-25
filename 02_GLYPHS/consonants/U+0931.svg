@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="900" viewBox="0 0 860 900">
+  <g id="glyph-U+0931" data-unicode="U+0931">
+    <g id="guides-U+0931" data-export="false">
+      <line x1="40" y1="180" x2="840" y2="180" stroke="#f66" stroke-dasharray="8 6"/>
+      <line x1="40" y1="820" x2="840" y2="820" stroke="#66f" stroke-dasharray="8 6"/>
+    </g>
+    <g id="outlines-U+0931">
+      <path d="M116 180H636 M360 180 V300 A125 125 0 1 0 360 550 L540 780 M280 780 A28 28 0 1 0 280 836 A28 28 0 1 0 280 780" fill="none" stroke="black" stroke-width="72" stroke-linecap="butt" stroke-linejoin="round"/>
+    </g>
+    <text x="80" y="880" data-export="false" font-family="monospace" font-size="30">ऱ U+0931 adv=680 LSB=80 RSB=80</text>
+  </g>
+</svg>
