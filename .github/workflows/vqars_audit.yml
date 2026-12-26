@@ -1,0 +1,19 @@
+name: VEERBHADRA VQARS 1.0 Remote Test
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run VQARS Verification
+        run: |
+          python -c "import decimal, hashlib; print('Python & crypto ready')"
+          # Uncomment and adjust once your runner script is in the repo:
+          # python veerbhadra_corpus_100k.py
